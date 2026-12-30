@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FRIDAY Terminal
+Exec="@APPDIR@/terminal.py"
+Icon=utilities-terminal
+StartupWMClass=Friday
+Categories=System;TerminalEmulator;
+Terminal=false
