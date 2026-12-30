@@ -1,5 +1,19 @@
 # FRIDAY Terminal
 
+![FRIDAY Terminal preview](screenshots/friday-terminal.webp)
+
+
+
+
+
+
+
+
+
+
+
+
+
 A customizable Linux terminal built with Python, GTK 3, and VTE, designed for developers and everyday productivity.
 
 <!-- Add your privacy-redacted screenshot at screenshots/friday-terminal.webp, then uncomment the line below.
